@@ -1,39 +1,12 @@
+<!-- mindattic:readme-pointer v1 | Generated from MindAttic.Agency/shared/readme-pointer (MAT-T355). The documentation lives on the MindAttic wiki; this repo's former README is docs/overview.md, which the wiki uses as its front page. Edit docs/, not this file. -->
 # MindAttic.Cryptography
 
 Planned .NET library of cryptographic helpers shared across the MindAttic ecosystem. Not built yet: the repository holds only agent scaffolding, no library code.
 
-![.NET](https://img.shields.io/badge/.NET-library-512BD4) ![Status](https://img.shields.io/badge/status-placeholder-lightgrey)
+## [Read the documentation &rarr;](https://mindattic.com/wiki/docs/index.php?title=MindAttic.Cryptography)
 
-## Status
+Everything about MindAttic.Cryptography (what it is, how to set it up, configure and use it, and how it works inside) is on its page in the [MindAttic documentation wiki](https://mindattic.com/wiki/docs/index.php?title=MindAttic.Cryptography), the one searchable source of truth for every MindAttic project.
 
-MindAttic.Cryptography is a placeholder. There is no project file, no source and no package yet. Its purpose, per the repository description, is to be a shared home for cryptographic helpers used by other MindAttic libraries and apps.
-
-One extraction has already been tried. [MindAttic.Authentication](https://github.com/mindattic/MindAttic.Authentication) once moved its Argon2id password hashing, PHC string handling, TOTP and secret resolution into a standalone MindAttic.Cryptography package, then reverted that change; those primitives still live inside MindAttic.Authentication today. Its README records the details.
-
-What is here today:
-
-| Path | Purpose |
-| --- | --- |
-| `AGENTS.md` | Points coding agents at the shared MindAttic agent standard |
-| `.prose/commands/` | Portable aliases (commit, do, progress, quickload, quicksave, show) that call the shared agent runner |
-| `.claude/` | Client settings: a context-usage status line and the quicksave and quickload hooks |
-| `.gitignore` | Ignores the local quicksave transcript |
-
-## Roadmap
-
-Planned, not started:
-
-- Create the .NET class library project.
-- Decide which primitives move here, starting with the candidates from the earlier MindAttic.Authentication extraction.
-
-There is nothing to install or run yet.
-
-## Documentation
-
-- [AGENTS.md](AGENTS.md) — agent entry point for this repository.
-
-## License
-
-No license file. All rights reserved.
-
-Part of [MindAttic](https://mindattic.com) — see more projects at [github.com/mindattic](https://github.com/mindattic). Related: [MindAttic.Authentication](https://github.com/mindattic/MindAttic.Authentication).
+- **Documentation:** [MindAttic wiki: MindAttic.Cryptography](https://mindattic.com/wiki/docs/index.php?title=MindAttic.Cryptography)
+- **Project page:** [mindattic.github.io/MindAttic.Cryptography](https://mindattic.github.io/MindAttic.Cryptography/)
+- **Documentation source:** the [`docs/`](docs/) folder of this repository, published to the wiki automatically
